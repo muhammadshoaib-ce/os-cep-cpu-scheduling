@@ -612,8 +612,6 @@ Stated openly, because they affect how the results should be read.
 | Name | Enrolment number |
 |---|:--:|
 | **Muhammad Shoaib** | 09-132242-032 |
-| **Muhammad Ubaid-ur-Rehman** | 09-132242-035 |
-| **Muhammad Ali** | 09-132242-025 |
 
 Computer Engineering, BCE-5A, Bahria University Islamabad
 Operating Systems, Complex Engineering Problem, Fall 2026
